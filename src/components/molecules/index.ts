@@ -1,0 +1,6 @@
+export { UserAvatar } from './user-avatar'
+export { SearchInput } from './search-input'
+export { TaskCard } from './task-card'
+export { ProjectCard } from './project-card'
+export { StatCard } from './stat-card'
+export { ActivityItem } from './activity-item'
